@@ -15,8 +15,7 @@ docs/
 
 
 # Foundry / Solidity
-out/
-cache/
+
 lib/
 node_modules/
 *.env
